@@ -1,2 +1,9 @@
 *.txt
 *.JPG
+.venv/
+venv/
+__pycache__/
+*.pyc
+outputs/
+
+data/annotations_coco.json
