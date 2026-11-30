@@ -75,12 +75,12 @@ def evaluate(gt_json, dt_json, out_dir):
 
 if __name__ == "__main__":
     predictions_to_coco(
-        "data/annotations_coco.json",
+        "data/labels_coco/annotations_detection_coco.json",          # ← novo
         "outputs/predictions/predictions.json",
         "outputs/predictions/predictions_coco.json",
     )
     evaluate(
-        "data/annotations_coco.json",
+        "data/labels_coco/annotations_detection_coco.json",          # ← novo
         "outputs/predictions/predictions_coco.json",
         "outputs/metrics",
     )

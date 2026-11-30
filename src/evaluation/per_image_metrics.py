@@ -51,7 +51,7 @@ def parse_fname(fname):
 from collections import Counter  # adicione no topo
 
 def main():
-    with open("data/annotations_coco.json") as f:
+    with open("data/labels_coco/annotations_detection_coco.json") as f:
         coco = json.load(f)
     with open("outputs/predictions/predictions.json") as f:
         preds = json.load(f)
