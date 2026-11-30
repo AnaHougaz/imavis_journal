@@ -1,0 +1,15 @@
+Mask R-CNN inference config (used for the paper):
+
+- model: maskrcnn_resnet50_fpn (COCO pre-trained)
+- weights: MaskRCNN_ResNet50_FPN_Weights.DEFAULT
+- device: CPU (GPU RTX 2050 4GB insufficient for paste_masks_in_image at
+  original image resolution)
+- torch: 
+- torchvision: 
+- transform.min_size: (320,)
+- transform.max_size: 500
+- detections_per_img: 20
+- box_score_thresh: 0.05
+- score filter (pre-RLE): > 0.10
+- mask binarization: >= 0.5
+- date: 2026-11-30T11:03:49-03:00
