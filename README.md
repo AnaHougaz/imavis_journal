@@ -24,6 +24,10 @@ pip install -r requirements.txt --extra-index-url https://download.pytorch.org/w
 
 <!-- RESULTS_START -->
 
+### ALL não é uma classe — é a média das 3 classes (person + car + motorcycle)
+```bash
+AP_ALL = (AP_person × N_person + AP_car × N_car + AP_moto × N_moto) / (N_person + N_car + N_moto)
+```
 ### Comparação principal — AP@0.5 / AP@[.50:.95]
 
 | Classe | Detecção @800 | Detecção @320 | Segmentação @320 |
