@@ -2,23 +2,23 @@
 
 ### Dependências base
 
-\`\`\`bash
+```bash
 python -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
-\`\`\`
+```
 
 ### PyTorch — escolha conforme hardware
 
 **GPU (CUDA 12.6, recomendado se tiver ≥6 GB VRAM):**
-\`\`\`bash
+```bash
 pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cu126
-\`\`\`
+```
 
 **CPU (funciona, mas a segmentação fica ~20× mais lenta):**
-\`\`\`bash
+```bash
 pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
-\`\`\`
+```
 
 ### Notas de VRAM
 
