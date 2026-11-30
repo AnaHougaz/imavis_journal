@@ -1,6 +1,7 @@
 # data/ — Anotações e imagens
 
 ## Estrutura
+```text
 data/
 ├── images/ # 36 imagens (shot_<n>d<dist>f<focal>.JPG)
 ├── labels_yolo/ # 36 .txt em formato YOLO (origem da detecção)
@@ -10,7 +11,7 @@ data/
 ├── annotations_segmentation_coco.json # ground truth da SEGMENTAÇÃO (fonte: merge)
 ├── annotations_segmentation.csv # visão achatada do anterior
 └── _annotations_formatado.json # export bruto do Roboflow (fonte da segmentação)
-
+```
 
 ## Formatos
 
