@@ -1,9 +1,30 @@
-*.txt
-*.JPG
+# Python
 .venv/
 venv/
 __pycache__/
 *.pyc
-outputs/
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
 
-data/annotations_coco.json
+# Dados brutos grandes (não versionar)
+data/images/*.JPG
+data/images/*.jpg
+data/images/*.jpeg
+data/images/*.png
+data/labels_yolo/*.txt
+
+# Outputs regeneráveis (não versionar)
+outputs/predictions/*.json
+outputs/figures/**/*.png
+outputs/figures/**/*.pdf
+
+# Mas: CSVs/JSONs de métricas e relatórios SÃO versionados
+!outputs/metrics/*.csv
+!outputs/metrics/*.json
+!outputs/reports/*.md
+
+# OS
+.DS_Store
+Thumbs.db
