@@ -11,6 +11,7 @@ CSV files behind the tables and figures of the paper. `python -m scripts.verify_
 | `face_*.csv`, `per_face_metrics.csv` | Face | detection, rank-1, CMC, and verification |
 | `ocr_*.csv`, `per_word_ocr_metrics.csv` | Text | detection, reading, and complete pipeline |
 | `fov_by_task.csv`, `fov_limits.csv` | All | correct results per field-of-view range; widest field of view for 90% recall |
+| `threshold_uncertainty.csv`, `architectures.csv`, and others | Robustness | see [docs/tasks/robustness.md](../../docs/tasks/robustness.md) |
 | `runtime.csv` | All | inference time and GPU memory |
 
 `coco_summary*`, `per_image_metrics_bbox_*`, and `per_image_segmentation_metrics.csv` belong to an earlier evaluation of detection and segmentation. They are kept for the record and are **not** used in the paper.

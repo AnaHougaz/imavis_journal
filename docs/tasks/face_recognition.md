@@ -19,3 +19,5 @@ bash scripts/reproduce.sh face
 Face embeddings are biometric data and are not distributed. They are generated locally in `outputs/predictions/`, which is ignored by git.
 
 Results: `outputs/metrics/face_*.csv` and `per_face_metrics.csv`.
+
+This result refers to the default pipeline. With SCRFD, aligned faces, and ArcFace trained on WebFace600K, rank-1 above 500 PPM is 96.7%. See [robustness.md](robustness.md).

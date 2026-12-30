@@ -5,7 +5,7 @@
 
 Code, reference annotations, and results of the paper:
 
-> A. Hougaz, L. Oliveira, G. Reis, G. Reis, L. Amparo. **Evaluating the Applicability of IEC 62676-4 Pixel Density Levels to Deep Neural Networks Across Seven Computer Vision Tasks Using Photogrammetry Criteria.** Manuscript in preparation, 2026.
+> A. Hougaz, L. Oliveira, G. Reis, G. Reis, L. Amparo. **Are IEC 62676-4 Pixel Density Levels Sufficient for Deep Neural Networks? A Controlled Study Across Seven Computer Vision Tasks** Manuscript in preparation, 2026.
 
 The IEC 62676-4 standard defines image quality levels in pixels per meter (PPM) for human operators. This work measures how pretrained networks respond to the same quantity. One scene was photographed at six distances (20 to 120 m) with six focal lengths (18 to 140 mm), which results in 36 images from 31 to 1462 PPM, and one pretrained pipeline was evaluated for the task mapped to each IEC level.
 
@@ -20,7 +20,7 @@ The IEC 62676-4 standard defines image quality levels in pixels per meter (PPM) 
 | Discern | 80 | [Instance segmentation](docs/tasks/detection_segmentation.md) | Mask R-CNN R50-FPN | 90% recall at 253 PPM (input 1207 px) |
 | Perceive | 125 | [Pose estimation](docs/tasks/pose_estimation.md) | YOLO11m-pose | 90% recall at 289 PPM (input 1280 px) |
 | Characterize | 250 | [Fine-grained recognition](docs/tasks/fine_grained_recognition.md) | PromptPAR (PA-100K) | mA of 71.4% at 200–300 PPM (constant answer = 50%) |
-| Validate | 500 | [Face recognition](docs/tasks/face_recognition.md) | Haar + ArcFace | Rank-1 of 66.7% above 500 PPM, with reference boxes |
+| Validate | 500 | [Face recognition](docs/tasks/face_recognition.md) | Haar + ArcFace | Rank-1 of 66.7% above 500 PPM, with reference boxes (96.7% with aligned faces and a more recent model) |
 | Scrutinize | 1500 | [Text recognition](docs/tasks/text_recognition.md) | EasyOCR | 90% of the words at 302 PPM (10 cm letters) |
 
 The numbers can be checked without the photographs:
@@ -92,7 +92,7 @@ Citation metadata is available in [CITATION.cff](CITATION.cff) (button *Cite thi
 ```bibtex
 @unpublished{hougaz2026iec62676,
   author = {Hougaz, Ana and Oliveira, Laurinne and Reis, Gabriel and Reis, Giselly and Amparo, Lucas},
-  title  = {Evaluating the Applicability of {IEC} 62676-4 Pixel Density Levels to Deep Neural Networks Across Seven Computer Vision Tasks Using Photogrammetry Criteria},
+  title  = {Are {IEC} 62676-4 Pixel Density Levels Sufficient for Deep Neural Networks? A Controlled Study Across Seven Computer Vision Tasks},
   year   = {2026},
   note   = {Manuscript in preparation}
 }

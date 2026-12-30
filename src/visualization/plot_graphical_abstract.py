@@ -46,7 +46,7 @@ def main(out):
     G, Y, R = "#1a9850", "#f2b233", "#d73027"
     rows = [("Scene classification", 20, "Yes", G, "Field of view matters more"), ("Object detection", 40, "No", R, f"Needs {v['det']:.0f} PPM*"),
             ("Instance segmentation", 80, "No", R, f"Needs {v['seg']:.0f} PPM*"), ("Pose estimation", 125, "No", R, f"Needs {v['pose']:.0f} PPM*"),
-            ("Fine-grained recognition", 250, "Partly", Y, "Small details are missed"), ("Face recognition", 500, "Partly", Y, "66.7% correct at best†"),
+            ("Fine-grained recognition", 250, "Partly", Y, "Small details are missed"), ("Face recognition", 500, "Partly", Y, "67–97% correct, by pipeline†"),
             ("Text recognition", 1500, "Yes", G, f"{v['ocr']:.0f} PPM* for 10 cm letters")]
     for i, (n, iec, ans, col, note) in enumerate(rows):
         y = 4.07 - i * .475

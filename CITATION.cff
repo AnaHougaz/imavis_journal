@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code or the annotations, please cite the paper."
 type: software
-title: "Evaluating the Applicability of IEC 62676-4 Pixel Density Levels to Deep Neural Networks: code and annotations"
+title: "Are IEC 62676-4 Pixel Density Levels Sufficient for Deep Neural Networks? Code and annotations"
 authors:
   - {family-names: Hougaz, given-names: Ana, affiliation: SENAI CIMATEC}
   - {family-names: Oliveira, given-names: Laurinne, affiliation: SENAI CIMATEC}

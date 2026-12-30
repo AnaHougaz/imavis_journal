@@ -19,7 +19,9 @@ The option `--size` is the maximum side accepted by torchvision. Values 500, 133
 
 | PPM for 90% recall | 483 px | 1207 px | 2560 px |
 |:--|--:|--:|--:|
-| Detection | 735 | 272 | 204 |
-| Segmentation | 608 | 253 | 165 |
+| Detection | 735\* | 272 | 204 |
+| Segmentation | 608\* | 253 | 165 |
+
+\* Extrapolated by the fitted curve: no PPM range reached 90% recall with this input.
 
 Results: `outputs/metrics/det_seg_*.csv` and `per_image_det_seg_metrics.csv`. `gradcam_detection.py` is an exploratory analysis that is not used in the paper.

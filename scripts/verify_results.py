@@ -27,6 +27,13 @@ def values():
     s = pd.read_csv(M / "scene_resampling.csv").query("target_ppm == 20")
     yield "Scene, resampled to 20 PPM: broad Top-1 (%)", s.top1_ok.mean() * 100, 58.3, 1
 
+    q = pd.read_csv(M / "threshold_uncertainty.csv").set_index(["task", "input"])
+    for k, lo, hi in ((("det", 1207), 212, 382), (("seg", 1207), 211, 324), (("pose", 1280), 242, 369), (("ocr", 2560), 250, 324)):
+        yield f"{k[0]}, input {k[1]}: lower limit of the 95% CI", q.ppm90_lo[k], lo, 0
+        yield f"{k[0]}, input {k[1]}: upper limit of the 95% CI", q.ppm90_hi[k], hi, 0
+    g = pd.read_csv(M / "face_aligned.csv").set_index(["model", "input", "ppm_bin"])
+    yield "Face with aligned faces and second model, >500 PPM: rank-1 (%)", g.rank1[("ArcFace R50 (WebFace600K)", "aligned", ">500")] * 100, 96.7, 1
+
 
 def main():
     bad = 0

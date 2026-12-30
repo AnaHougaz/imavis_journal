@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Runs inference, evaluation, and figures. Usage: scripts/reproduce.sh [scene|detseg|pose|par|face|ocr|figures|fov|runtime|all]
+# Runs inference, evaluation, and figures. Usage: scripts/reproduce.sh [scene|detseg|pose|par|face|ocr|figures|fov|robustness|runtime|all]
 # Requires the photographs in data/images/ (see data/README.md) and scripts/download_weights.sh.
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -15,10 +15,17 @@ face()   { run src.inference.run_face_inference; run src.evaluation.evaluate_fac
 ocr()    { run src.inference.run_ocr_inference; run src.evaluation.evaluate_ocr; run src.visualization.plots_ocr; }
 figures() { run src.visualization.plots_dataset; run src.visualization.plot_camera_model; run src.visualization.plots_qualitative; run src.visualization.plot_overview; }
 fov()    { run src.evaluation.evaluate_fov; run src.visualization.plots_fov outputs/figures; run src.visualization.plot_graphical_abstract outputs/figures; }
+robustness() {  # extra weights: see docs/tasks/robustness.md (R="$HOME/.cache/robustness")
+  R="${R:-$HOME/.cache/robustness}"; run src.evaluation.evaluate_uncertainty
+  for t in arch tiles resample context; do run src.inference.run_robustness_inference "$t" --weights "$R"; done
+  run src.evaluation.evaluate_robustness; run src.inference.run_ocr_resampled
+  run src.evaluation.evaluate_face_aligned --scrfd "$R/scrfd.onnx" --arcface "$HOME/.deepface/weights/arcface_weights.onnx" --w600k "$R/w600k.onnx"
+  run src.visualization.plots_robustness outputs/figures
+}
 runtime() { for t in scene det seg pose par face ocr; do run src.evaluation.benchmark_runtime --task "$t"; done; }
 
 case "${1:-all}" in
-  scene|detseg|pose|par|face|ocr|figures|fov|runtime) "$1" ;;
+  scene|detseg|pose|par|face|ocr|figures|fov|robustness|runtime) "$1" ;;
   all) scene; detseg; pose; par; face; ocr; figures; fov; run scripts.verify_results ;;
   *) echo "Unknown stage: $1"; exit 1 ;;
 esac
