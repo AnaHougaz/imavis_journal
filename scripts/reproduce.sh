@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Runs inference, evaluation, and figures. Usage: scripts/reproduce.sh [scene|detseg|pose|par|face|ocr|figures|runtime|all]
+# Runs inference, evaluation, and figures. Usage: scripts/reproduce.sh [scene|detseg|pose|par|face|ocr|figures|fov|runtime|all]
 # Requires the photographs in data/images/ (see data/README.md) and scripts/download_weights.sh.
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -14,10 +14,11 @@ par()    { run src.inference.run_par_inference --repo "$W/PromptPAR" --weights "
 face()   { run src.inference.run_face_inference; run src.evaluation.evaluate_face; run src.visualization.plots_face; }
 ocr()    { run src.inference.run_ocr_inference; run src.evaluation.evaluate_ocr; run src.visualization.plots_ocr; }
 figures() { run src.visualization.plots_dataset; run src.visualization.plot_camera_model; run src.visualization.plots_qualitative; run src.visualization.plot_overview; }
+fov()    { run src.evaluation.evaluate_fov; run src.visualization.plots_fov outputs/figures; run src.visualization.plot_graphical_abstract outputs/figures; }
 runtime() { for t in scene det seg pose par face ocr; do run src.evaluation.benchmark_runtime --task "$t"; done; }
 
 case "${1:-all}" in
-  scene|detseg|pose|par|face|ocr|figures|runtime) "$1" ;;
-  all) scene; detseg; pose; par; face; ocr; figures; run scripts.verify_results ;;
+  scene|detseg|pose|par|face|ocr|figures|fov|runtime) "$1" ;;
+  all) scene; detseg; pose; par; face; ocr; figures; fov; run scripts.verify_results ;;
   *) echo "Unknown stage: $1"; exit 1 ;;
 esac
