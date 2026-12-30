@@ -1,6 +1,7 @@
 # IEC 62676-4 pixel density levels and deep neural networks
 
 [![tests](https://github.com/AnaHougaz/imavis_journal/actions/workflows/tests.yml/badge.svg)](https://github.com/AnaHougaz/imavis_journal/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Code, reference annotations, and results of the paper:
 
@@ -96,6 +97,10 @@ Citation metadata is available in [CITATION.cff](CITATION.cff) (button *Cite thi
   note   = {Manuscript in preparation}
 }
 ```
+
+## License
+
+The content of this repository is distributed under the [MIT License](LICENSE). The photographs are not part of the repository and are not covered by it. Third-party components keep their own licenses, as described below.
 
 ## Third-party components
 

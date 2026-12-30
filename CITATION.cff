@@ -8,6 +8,7 @@ authors:
   - {family-names: Reis, given-names: Gabriel, affiliation: SENAI CIMATEC}
   - {family-names: Reis, given-names: Giselly, affiliation: SENAI CIMATEC}
   - {family-names: Amparo, given-names: Lucas, affiliation: SENAI CIMATEC}
+license: MIT
 version: 1.0.0
 date-released: "2026-12-30"
 repository-code: "https://github.com/AnaHougaz/imavis_journal"
