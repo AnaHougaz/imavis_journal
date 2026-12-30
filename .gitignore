@@ -1,9 +1,47 @@
-*.txt
-*.JPG
+# Python
 .venv/
 venv/
 __pycache__/
 *.pyc
-outputs/
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
 
-data/annotations_coco.json
+# Dados brutos grandes (não versionar)
+data/images/*.JPG
+data/images/*.jpg
+data/images/*.jpeg
+data/images/*.png
+data/labels_yolo/*.txt
+
+# Outputs regeneráveis (não versionar)
+outputs/predictions/*.json
+outputs/predictions/*.npz
+outputs/figures/**/*.png
+outputs/figures/**/*.pdf
+
+# Mas: CSVs/JSONs de métricas e relatórios SÃO versionados
+!outputs/metrics/*.csv
+!outputs/metrics/*.json
+!outputs/reports/*.md
+
+# OS
+.DS_Store
+Thumbs.db
+# Photographs of the participants: never versioned
+data/preannotations/**/fotos_ficha/
+data/**/*.[jJ][pP][gG]
+data/**/*.[pP][nN][gG]
+*.npz
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# Figure without people used in the README
+!docs/assets/*.png
+
+# Figures with photographs of the participants
+outputs/figures/**/*.[jJ][pP][gG]

@@ -1,0 +1,444 @@
+tarefa,arquivo,ppm_corrigido,ann_id_deteccao,pessoa,motivo
+pose,shot_1_d_20_f_18.JPG,188,157,P05,IoU com a caixa 0.56: conferir se e a pessoa certa
+pose,shot_1_d_20_f_18.JPG,188,158,P07,IoU com a caixa 0.57: conferir se e a pessoa certa
+pose,shot_1_d_20_f_18.JPG,188,160,P09,IoU com a caixa 0.59: conferir se e a pessoa certa
+pose,shot_2_d_20_f_24.JPG,251,313,P05,score 0.28; IoU com a caixa 0.54: conferir se e a pessoa certa; so 57% dos pontos na mascara
+pose,shot_2_d_20_f_24.JPG,251,317,P09,IoU com a caixa 0.58: conferir se e a pessoa certa
+pose,shot_3_d_20_f_35.JPG,365,403,P01,IoU com a caixa 0.52: conferir se e a pessoa certa
+pose,shot_3_d_20_f_35.JPG,365,411,P05,score 0.31; so 60% dos pontos na mascara
+pose,shot_3_d_20_f_35.JPG,365,415,P09,IoU com a caixa 0.51: conferir se e a pessoa certa
+pose,shot_4_d_20_f_50.JPG,522,424,P05,score 0.40; IoU com a caixa 0.44: conferir se e a pessoa certa; so 40% dos pontos na mascara
+pose,shot_4_d_20_f_50.JPG,522,428,P09,IoU com a caixa 0.50: conferir se e a pessoa certa
+pose,shot_5_d_20_f_70.JPG,731,435,P05,score 0.17; IoU com a caixa 0.40: conferir se e a pessoa certa; so 33% dos pontos na mascara
+pose,shot_5_d_20_f_70.JPG,731,439,P09,IoU com a caixa 0.50: conferir se e a pessoa certa
+pose,shot_5_d_20_f_70.JPG,731,440,P10,IoU com a caixa 0.58: conferir se e a pessoa certa
+pose,shot_6_d_20_f_140.JPG,1462,443,P06,10/17 pontos confiaveis
+pose,shot_6_d_20_f_140.JPG,1462,446,P09,score 0.13
+pose,shot_7_d_40_f_18.JPG,94,453,P03,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_7_d_40_f_18.JPG,94,455,P05,IoU com a caixa 0.58: conferir se e a pessoa certa
+pose,shot_7_d_40_f_18.JPG,94,459,P09,IoU com a caixa 0.55: conferir se e a pessoa certa
+pose,shot_8_d_40_f_24.JPG,125,469,P05,IoU com a caixa 0.51: conferir se e a pessoa certa
+pose,shot_8_d_40_f_24.JPG,125,473,P09,IoU com a caixa 0.59: conferir se e a pessoa certa
+pose,shot_9_d_40_f_35.JPG,183,480,P02,IoU com a caixa 0.44: conferir se e a pessoa certa
+pose,shot_10_d_40_f_50.JPG,261,9,P09,IoU com a caixa 0.54: conferir se e a pessoa certa
+pose,shot_11_d_40_f_70.JPG,365,19,P05,IoU com a caixa 0.58: conferir se e a pessoa certa
+pose,shot_11_d_40_f_70.JPG,365,23,P09,IoU com a caixa 0.54: conferir se e a pessoa certa
+pose,shot_12_d_40_f_140.JPG,731,34,P09,IoU com a caixa 0.59: conferir se e a pessoa certa
+pose,shot_12_d_40_f_140.JPG,731,35,P10,IoU com a caixa 0.58: conferir se e a pessoa certa; 9/17 pontos confiaveis
+pose,shot_13_d_60_f_18.JPG,63,42,P02,score 0.10
+pose,shot_13_d_60_f_18.JPG,63,43,P03,score 0.23
+pose,shot_13_d_60_f_18.JPG,63,46,P07,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_13_d_60_f_18.JPG,63,50,P05,score 0.38; 11/17 pontos confiaveis
+pose,shot_14_d_60_f_24.JPG,84,57,P02,score 0.39
+pose,shot_14_d_60_f_24.JPG,84,60,P05,IoU com a caixa 0.55: conferir se e a pessoa certa
+pose,shot_14_d_60_f_35.JPG,122,77,P09,IoU com a caixa 0.59: conferir se e a pessoa certa
+pose,shot_15_d_60_f_50.JPG,174,84,P02,10/17 pontos confiaveis
+pose,shot_15_d_60_f_50.JPG,174,91,P09,IoU com a caixa 0.53: conferir se e a pessoa certa
+pose,shot_16_d_60_f_70.JPG,244,105,P09,IoU com a caixa 0.58: conferir se e a pessoa certa
+pose,shot_17_d_60_f_140.JPG,487,119,P09,IoU com a caixa 0.55: conferir se e a pessoa certa
+pose,shot_18_d_80_f_18.JPG,47,125,P01,IoU com a caixa 0.52: conferir se e a pessoa certa
+pose,shot_18_d_80_f_18.JPG,47,126,P03,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_18_d_80_f_18.JPG,47,127,P04,score 0.20
+pose,shot_18_d_80_f_18.JPG,47,130,P02,score 0.42
+pose,shot_18_d_80_f_18.JPG,47,131,P08,score 0.31; IoU com a caixa 0.58: conferir se e a pessoa certa; 10/17 pontos confiaveis
+pose,shot_19_d_80_f_24.JPG,63,139,P03,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_19_d_80_f_24.JPG,63,143,P07,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_19_d_80_f_24.JPG,63,144,P08,11/17 pontos confiaveis
+pose,shot_19_d_80_f_24.JPG,63,146,P09,IoU com a caixa 0.58: conferir se e a pessoa certa
+pose,shot_20_d_80_f_35.JPG,91,168,P03,score 0.16; IoU com a caixa 0.52: conferir se e a pessoa certa
+pose,shot_20_d_80_f_35.JPG,91,174,P02,11/17 pontos confiaveis
+pose,shot_21_d_80_f_50.JPG,131,180,P01,so 60% dos pontos na mascara
+pose,shot_21_d_80_f_50.JPG,131,185,P06,11/17 pontos confiaveis
+pose,shot_22_d_80_f_70.JPG,183,199,P03,IoU com a caixa 0.52: conferir se e a pessoa certa
+pose,shot_22_d_80_f_70.JPG,183,202,P06,11/17 pontos confiaveis
+pose,shot_23_d_80_f_140.JPG,365,212,P01,IoU com a caixa 0.59: conferir se e a pessoa certa
+pose,shot_24_d_100_f_18.JPG,38,222,P01,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_24_d_100_f_18.JPG,38,227,P03,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_24_d_100_f_18.JPG,38,229,P02,IoU com a caixa 0.58: conferir se e a pessoa certa
+pose,shot_24_d_100_f_18.JPG,38,230,P05,IoU com a caixa 0.39: conferir se e a pessoa certa; so 0% dos pontos na mascara; 11/17 pontos confiaveis
+pose,shot_24_d_100_f_18.JPG,38,231,P07,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_24_d_100_f_18.JPG,38,232,P08,score 0.07; 10/17 pontos confiaveis
+pose,shot_24_d_100_f_18.JPG,38,234,P10,score 0.34; 10/17 pontos confiaveis
+pose,shot_24_d_100_f_18.JPG,38,235,P09,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_25_d_100_f_24.JPG,50,236,P01,score 0.32
+pose,shot_25_d_100_f_24.JPG,50,241,P03,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_25_d_100_f_24.JPG,50,242,P04,IoU com a caixa 0.52: conferir se e a pessoa certa
+pose,shot_25_d_100_f_24.JPG,50,243,P02,IoU com a caixa 0.56: conferir se e a pessoa certa; 10/17 pontos confiaveis
+pose,shot_25_d_100_f_24.JPG,50,244,P07,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_25_d_100_f_24.JPG,50,248,P09,11/17 pontos confiaveis
+pose,shot_26_d_100_f_35.JPG,73,250,P03,score 0.42; IoU com a caixa 0.59: conferir se e a pessoa certa
+pose,shot_26_d_100_f_35.JPG,73,252,P02,11/17 pontos confiaveis
+pose,shot_26_d_100_f_35.JPG,73,253,P05,IoU com a caixa 0.42: conferir se e a pessoa certa; 10/17 pontos confiaveis
+pose,shot_26_d_100_f_35.JPG,73,254,P07,score 0.11
+pose,shot_27_d_100_f_50.JPG,104,263,P01,so 50% dos pontos na mascara
+pose,shot_27_d_100_f_50.JPG,104,268,P03,score 0.41; IoU com a caixa 0.50: conferir se e a pessoa certa
+pose,shot_27_d_100_f_50.JPG,104,271,P05,so 64% dos pontos na mascara; 11/17 pontos confiaveis
+pose,shot_27_d_100_f_50.JPG,104,272,P07,score 0.35
+pose,shot_28_d_100_f_70.JPG,146,277,P01,IoU com a caixa 0.59: conferir se e a pessoa certa
+pose,shot_29_d_100_f_140.JPG,292,299,P05,IoU com a caixa 0.41: conferir se e a pessoa certa; 10/17 pontos confiaveis
+pose,shot_30_d_120_f_18.JPG,31,319,P01,score 0.06; IoU com a caixa 0.60: conferir se e a pessoa certa; 8/17 pontos confiaveis
+pose,shot_30_d_120_f_18.JPG,31,320,P02,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_30_d_120_f_18.JPG,31,321,P04,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_30_d_120_f_18.JPG,31,322,P05,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_30_d_120_f_18.JPG,31,323,P03,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_30_d_120_f_18.JPG,31,324,P07,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_30_d_120_f_18.JPG,31,325,P08,IoU com a caixa 0.42: conferir se e a pessoa certa; 11/17 pontos confiaveis
+pose,shot_30_d_120_f_18.JPG,31,326,P06,IoU com a caixa 0.51: conferir se e a pessoa certa; 11/17 pontos confiaveis
+pose,shot_30_d_120_f_18.JPG,31,327,P10,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_30_d_120_f_18.JPG,31,328,P09,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_31_d_120_f_24.JPG,42,338,P02,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_31_d_120_f_24.JPG,42,339,P04,score 0.16; IoU com a caixa 0.48: conferir se e a pessoa certa; so 50% dos pontos na mascara
+pose,shot_31_d_120_f_24.JPG,42,341,P03,IoU com a caixa 0.45: conferir se e a pessoa certa
+pose,shot_31_d_120_f_24.JPG,42,342,P07,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_31_d_120_f_24.JPG,42,343,P08,IoU com a caixa 0.58: conferir se e a pessoa certa
+pose,shot_31_d_120_f_24.JPG,42,345,P10,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_31_d_120_f_24.JPG,42,346,P09,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_32_d_120_f_35.JPG,61,347,P01,IoU com a caixa 0.51: conferir se e a pessoa certa
+pose,shot_32_d_120_f_35.JPG,61,352,P02,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_32_d_120_f_35.JPG,61,356,P07,score 0.25; IoU com a caixa 0.59: conferir se e a pessoa certa
+pose,shot_32_d_120_f_35.JPG,61,359,P10,11/17 pontos confiaveis
+pose,shot_32_d_120_f_35.JPG,61,360,P09,IoU com a caixa 0.53: conferir se e a pessoa certa
+pose,shot_33_d_120_f_50.JPG,87,366,P02,sem pose detectada: anotar a mao ou marcar nao anotavel
+pose,shot_33_d_120_f_50.JPG,87,370,P07,IoU com a caixa 0.59: conferir se e a pessoa certa
+pose,shot_34_d_120_f_70.JPG,122,380,P02,score 0.31
+pose,shot_35_d_120_f_140.JPG,244,395,P04,IoU com a caixa 0.55: conferir se e a pessoa certa
+pose,shot_35_d_120_f_140.JPG,244,402,P09,IoU com a caixa 0.59: conferir se e a pessoa certa
+face,shot_1_d_20_f_18.JPG,188,152,P01,caixa estimada pela pose
+face,shot_1_d_20_f_18.JPG,188,153,P02,caixa estimada pela pose
+face,shot_1_d_20_f_18.JPG,188,154,P03,caixa estimada pela pose
+face,shot_1_d_20_f_18.JPG,188,156,P06,caixa estimada pela pose
+face,shot_1_d_20_f_18.JPG,188,159,P08,caixa estimada pela pose
+face,shot_2_d_20_f_24.JPG,251,305,P01,caixa estimada pela pose
+face,shot_2_d_20_f_24.JPG,251,311,P03,caixa estimada pela pose
+face,shot_2_d_20_f_24.JPG,251,312,P04,caixa estimada pela pose
+face,shot_2_d_20_f_24.JPG,251,314,P06,caixa estimada pela pose
+face,shot_2_d_20_f_24.JPG,251,316,P08,caixa estimada pela pose
+face,shot_3_d_20_f_35.JPG,365,403,P01,caixa estimada pela pose
+face,shot_3_d_20_f_35.JPG,365,408,P02,caixa estimada pela pose
+face,shot_3_d_20_f_35.JPG,365,409,P03,caixa estimada pela pose
+face,shot_3_d_20_f_35.JPG,365,410,P04,caixa estimada pela pose
+face,shot_3_d_20_f_35.JPG,365,412,P06,caixa estimada pela pose
+face,shot_3_d_20_f_35.JPG,365,414,P08,caixa estimada pela pose
+face,shot_4_d_20_f_50.JPG,522,418,P02,caixa estimada pela pose
+face,shot_4_d_20_f_50.JPG,522,419,P03,caixa estimada pela pose
+face,shot_4_d_20_f_50.JPG,522,420,P04,caixa estimada pela pose
+face,shot_4_d_20_f_50.JPG,522,425,P06,caixa estimada pela pose
+face,shot_4_d_20_f_50.JPG,522,426,P07,caixa estimada pela pose
+face,shot_4_d_20_f_50.JPG,522,427,P08,caixa estimada pela pose
+face,shot_5_d_20_f_70.JPG,731,434,P04,caixa estimada pela pose
+face,shot_5_d_20_f_70.JPG,731,435,P05,caixa estimada pela pose
+face,shot_5_d_20_f_70.JPG,731,437,P07,caixa estimada pela pose
+face,shot_5_d_20_f_70.JPG,731,438,P08,caixa estimada pela pose
+face,shot_6_d_20_f_140.JPG,1462,444,P07,caixa estimada pela pose
+face,shot_6_d_20_f_140.JPG,1462,445,P08,caixa estimada pela pose
+face,shot_7_d_40_f_18.JPG,94,447,P01,caixa estimada pela pose
+face,shot_7_d_40_f_18.JPG,94,452,P02,caixa estimada pela pose
+face,shot_7_d_40_f_18.JPG,94,453,P03,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_7_d_40_f_18.JPG,94,454,P04,caixa estimada pela pose
+face,shot_7_d_40_f_18.JPG,94,455,P05,caixa estimada pela pose
+face,shot_7_d_40_f_18.JPG,94,456,P06,caixa estimada pela pose
+face,shot_7_d_40_f_18.JPG,94,457,P07,caixa estimada pela pose
+face,shot_7_d_40_f_18.JPG,94,458,P08,caixa estimada pela pose
+face,shot_7_d_40_f_18.JPG,94,459,P09,caixa estimada pela pose
+face,shot_8_d_40_f_24.JPG,125,461,P01,caixa estimada pela pose
+face,shot_8_d_40_f_24.JPG,125,466,P02,caixa estimada pela pose
+face,shot_8_d_40_f_24.JPG,125,468,P04,caixa estimada pela pose
+face,shot_8_d_40_f_24.JPG,125,470,P06,caixa estimada pela pose
+face,shot_8_d_40_f_24.JPG,125,471,P07,caixa estimada pela pose
+face,shot_8_d_40_f_24.JPG,125,472,P08,caixa estimada pela pose
+face,shot_8_d_40_f_24.JPG,125,473,P09,caixa estimada pela pose
+face,shot_9_d_40_f_35.JPG,183,475,P01,caixa estimada pela pose
+face,shot_9_d_40_f_35.JPG,183,480,P02,caixa estimada pela pose
+face,shot_9_d_40_f_35.JPG,183,482,P04,caixa estimada pela pose
+face,shot_9_d_40_f_35.JPG,183,484,P06,caixa estimada pela pose
+face,shot_9_d_40_f_35.JPG,183,485,P07,caixa estimada pela pose
+face,shot_9_d_40_f_35.JPG,183,486,P08,caixa estimada pela pose
+face,shot_9_d_40_f_35.JPG,183,487,P09,caixa estimada pela pose
+face,shot_10_d_40_f_50.JPG,261,1,P01,caixa estimada pela pose
+face,shot_10_d_40_f_50.JPG,261,2,P02,caixa estimada pela pose
+face,shot_10_d_40_f_50.JPG,261,4,P04,caixa estimada pela pose
+face,shot_10_d_40_f_50.JPG,261,6,P06,caixa estimada pela pose
+face,shot_10_d_40_f_50.JPG,261,7,P07,caixa estimada pela pose
+face,shot_10_d_40_f_50.JPG,261,8,P08,caixa estimada pela pose
+face,shot_10_d_40_f_50.JPG,261,9,P09,caixa estimada pela pose
+face,shot_11_d_40_f_70.JPG,365,15,P01,caixa estimada pela pose
+face,shot_11_d_40_f_70.JPG,365,16,P02,caixa estimada pela pose
+face,shot_11_d_40_f_70.JPG,365,17,P03,caixa estimada pela pose
+face,shot_11_d_40_f_70.JPG,365,18,P04,caixa estimada pela pose
+face,shot_11_d_40_f_70.JPG,365,20,P06,caixa estimada pela pose
+face,shot_11_d_40_f_70.JPG,365,21,P07,caixa estimada pela pose
+face,shot_11_d_40_f_70.JPG,365,22,P08,caixa estimada pela pose
+face,shot_11_d_40_f_70.JPG,365,23,P09,caixa estimada pela pose
+face,shot_12_d_40_f_140.JPG,731,29,P04,caixa estimada pela pose
+face,shot_12_d_40_f_140.JPG,731,31,P06,caixa estimada pela pose
+face,shot_12_d_40_f_140.JPG,731,32,P07,caixa estimada pela pose
+face,shot_12_d_40_f_140.JPG,731,33,P08,caixa estimada pela pose
+face,shot_12_d_40_f_140.JPG,731,35,P10,caixa estimada pela pose
+face,shot_12_d_40_f_140.JPG,731,37,P02,caixa estimada pela pose
+face,shot_13_d_60_f_18.JPG,63,41,P01,caixa estimada pela pose; rosto ~14 px: provavel nao anotavel
+face,shot_13_d_60_f_18.JPG,63,42,P02,caixa estimada pela pose; rosto ~14 px: provavel nao anotavel
+face,shot_13_d_60_f_18.JPG,63,43,P03,caixa estimada pela pose; rosto ~14 px: provavel nao anotavel
+face,shot_13_d_60_f_18.JPG,63,44,P04,caixa estimada pela pose; rosto ~14 px: provavel nao anotavel
+face,shot_13_d_60_f_18.JPG,63,45,P06,caixa estimada pela pose; rosto ~14 px: provavel nao anotavel
+face,shot_13_d_60_f_18.JPG,63,46,P07,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_13_d_60_f_18.JPG,63,47,P08,caixa estimada pela pose; rosto ~14 px: provavel nao anotavel
+face,shot_13_d_60_f_18.JPG,63,48,P09,caixa estimada pela pose; rosto ~14 px: provavel nao anotavel
+face,shot_13_d_60_f_18.JPG,63,49,P10,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_13_d_60_f_18.JPG,63,50,P05,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_14_d_60_f_24.JPG,84,56,P01,rosto ~19 px: provavel nao anotavel
+face,shot_14_d_60_f_24.JPG,84,57,P02,caixa estimada pela pose; rosto ~19 px: provavel nao anotavel
+face,shot_14_d_60_f_24.JPG,84,58,P03,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_14_d_60_f_24.JPG,84,59,P04,caixa estimada pela pose; rosto ~19 px: provavel nao anotavel
+face,shot_14_d_60_f_24.JPG,84,60,P05,rosto ~19 px: provavel nao anotavel
+face,shot_14_d_60_f_24.JPG,84,61,P06,caixa estimada pela pose; rosto ~19 px: provavel nao anotavel
+face,shot_14_d_60_f_24.JPG,84,62,P07,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_14_d_60_f_24.JPG,84,63,P08,caixa estimada pela pose; rosto ~19 px: provavel nao anotavel
+face,shot_14_d_60_f_24.JPG,84,64,P09,caixa estimada pela pose; rosto ~19 px: provavel nao anotavel
+face,shot_14_d_60_f_24.JPG,84,65,P10,caixa estimada pela pose; rosto ~19 px: provavel nao anotavel
+face,shot_14_d_60_f_35.JPG,122,70,P02,caixa estimada pela pose
+face,shot_14_d_60_f_35.JPG,122,71,P03,caixa estimada pela pose
+face,shot_14_d_60_f_35.JPG,122,72,P04,caixa estimada pela pose
+face,shot_14_d_60_f_35.JPG,122,73,P05,caixa estimada pela pose
+face,shot_14_d_60_f_35.JPG,122,74,P06,caixa estimada pela pose
+face,shot_14_d_60_f_35.JPG,122,75,P07,caixa estimada pela pose
+face,shot_14_d_60_f_35.JPG,122,76,P08,caixa estimada pela pose
+face,shot_14_d_60_f_35.JPG,122,77,P09,caixa estimada pela pose
+face,shot_14_d_60_f_35.JPG,122,78,P10,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_15_d_60_f_50.JPG,174,83,P01,caixa estimada pela pose
+face,shot_15_d_60_f_50.JPG,174,84,P02,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_15_d_60_f_50.JPG,174,85,P03,caixa estimada pela pose
+face,shot_15_d_60_f_50.JPG,174,86,P04,caixa estimada pela pose
+face,shot_15_d_60_f_50.JPG,174,87,P05,caixa estimada pela pose
+face,shot_15_d_60_f_50.JPG,174,88,P06,caixa estimada pela pose
+face,shot_15_d_60_f_50.JPG,174,89,P07,caixa estimada pela pose
+face,shot_15_d_60_f_50.JPG,174,90,P08,caixa estimada pela pose
+face,shot_15_d_60_f_50.JPG,174,91,P09,caixa estimada pela pose
+face,shot_16_d_60_f_70.JPG,244,97,P01,caixa estimada pela pose
+face,shot_16_d_60_f_70.JPG,244,98,P02,caixa estimada pela pose
+face,shot_16_d_60_f_70.JPG,244,99,P03,caixa estimada pela pose
+face,shot_16_d_60_f_70.JPG,244,100,P04,caixa estimada pela pose
+face,shot_16_d_60_f_70.JPG,244,102,P06,caixa estimada pela pose
+face,shot_16_d_60_f_70.JPG,244,103,P07,caixa estimada pela pose
+face,shot_16_d_60_f_70.JPG,244,104,P08,caixa estimada pela pose
+face,shot_16_d_60_f_70.JPG,244,106,P10,caixa estimada pela pose
+face,shot_17_d_60_f_140.JPG,487,111,P01,caixa estimada pela pose
+face,shot_17_d_60_f_140.JPG,487,112,P02,caixa estimada pela pose
+face,shot_17_d_60_f_140.JPG,487,114,P04,caixa estimada pela pose
+face,shot_17_d_60_f_140.JPG,487,116,P06,caixa estimada pela pose
+face,shot_17_d_60_f_140.JPG,487,117,P07,caixa estimada pela pose
+face,shot_17_d_60_f_140.JPG,487,118,P08,caixa estimada pela pose
+face,shot_18_d_80_f_18.JPG,47,125,P01,caixa estimada pela pose; rosto ~11 px: provavel nao anotavel
+face,shot_18_d_80_f_18.JPG,47,126,P03,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_18_d_80_f_18.JPG,47,127,P04,caixa estimada pela pose; rosto ~11 px: provavel nao anotavel
+face,shot_18_d_80_f_18.JPG,47,128,P05,caixa estimada pela pose; rosto ~11 px: provavel nao anotavel
+face,shot_18_d_80_f_18.JPG,47,129,P06,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_18_d_80_f_18.JPG,47,130,P02,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_18_d_80_f_18.JPG,47,131,P08,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_18_d_80_f_18.JPG,47,132,P09,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_18_d_80_f_18.JPG,47,133,P10,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_19_d_80_f_24.JPG,63,138,P01,caixa estimada pela pose; rosto ~14 px: provavel nao anotavel
+face,shot_19_d_80_f_24.JPG,63,139,P03,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_19_d_80_f_24.JPG,63,140,P04,caixa estimada pela pose; rosto ~14 px: provavel nao anotavel
+face,shot_19_d_80_f_24.JPG,63,141,P06,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_19_d_80_f_24.JPG,63,142,P05,caixa estimada pela pose; rosto ~14 px: provavel nao anotavel
+face,shot_19_d_80_f_24.JPG,63,143,P07,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_19_d_80_f_24.JPG,63,144,P08,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_19_d_80_f_24.JPG,63,145,P02,caixa estimada pela pose; rosto ~14 px: provavel nao anotavel
+face,shot_19_d_80_f_24.JPG,63,146,P09,caixa estimada pela pose; rosto ~14 px: provavel nao anotavel
+face,shot_19_d_80_f_24.JPG,63,147,P10,caixa estimada pela pose; rosto ~14 px: provavel nao anotavel
+face,shot_20_d_80_f_35.JPG,91,167,P01,caixa estimada pela pose
+face,shot_20_d_80_f_35.JPG,91,168,P03,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_20_d_80_f_35.JPG,91,170,P05,caixa estimada pela pose
+face,shot_20_d_80_f_35.JPG,91,171,P06,caixa estimada pela pose
+face,shot_20_d_80_f_35.JPG,91,172,P07,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_20_d_80_f_35.JPG,91,173,P08,caixa estimada pela pose
+face,shot_20_d_80_f_35.JPG,91,174,P02,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_20_d_80_f_35.JPG,91,175,P09,caixa estimada pela pose
+face,shot_20_d_80_f_35.JPG,91,176,P10,caixa estimada pela pose
+face,shot_21_d_80_f_50.JPG,131,180,P01,caixa estimada pela pose
+face,shot_21_d_80_f_50.JPG,131,182,P03,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_21_d_80_f_50.JPG,131,184,P05,caixa estimada pela pose
+face,shot_21_d_80_f_50.JPG,131,185,P06,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_21_d_80_f_50.JPG,131,186,P07,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_21_d_80_f_50.JPG,131,187,P08,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_21_d_80_f_50.JPG,131,188,P02,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_21_d_80_f_50.JPG,131,189,P09,caixa estimada pela pose
+face,shot_21_d_80_f_50.JPG,131,190,P10,caixa estimada pela pose
+face,shot_22_d_80_f_70.JPG,183,198,P01,caixa estimada pela pose
+face,shot_22_d_80_f_70.JPG,183,199,P03,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_22_d_80_f_70.JPG,183,201,P05,caixa estimada pela pose
+face,shot_22_d_80_f_70.JPG,183,202,P06,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_22_d_80_f_70.JPG,183,203,P07,caixa estimada pela pose
+face,shot_22_d_80_f_70.JPG,183,204,P08,caixa estimada pela pose
+face,shot_22_d_80_f_70.JPG,183,205,P02,caixa estimada pela pose
+face,shot_22_d_80_f_70.JPG,183,207,P10,caixa estimada pela pose
+face,shot_23_d_80_f_140.JPG,365,212,P01,caixa estimada pela pose
+face,shot_23_d_80_f_140.JPG,365,213,P03,caixa estimada pela pose
+face,shot_23_d_80_f_140.JPG,365,216,P06,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_23_d_80_f_140.JPG,365,217,P07,caixa estimada pela pose
+face,shot_23_d_80_f_140.JPG,365,218,P08,caixa estimada pela pose
+face,shot_23_d_80_f_140.JPG,365,219,P02,caixa estimada pela pose
+face,shot_23_d_80_f_140.JPG,365,221,P10,caixa estimada pela pose
+face,shot_24_d_100_f_18.JPG,38,222,P01,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_24_d_100_f_18.JPG,38,227,P03,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_24_d_100_f_18.JPG,38,228,P04,caixa estimada pela pose; rosto ~9 px: provavel nao anotavel
+face,shot_24_d_100_f_18.JPG,38,229,P02,caixa estimada pela pose; rosto ~9 px: provavel nao anotavel
+face,shot_24_d_100_f_18.JPG,38,230,P05,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_24_d_100_f_18.JPG,38,231,P07,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_24_d_100_f_18.JPG,38,232,P08,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_24_d_100_f_18.JPG,38,233,P06,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_24_d_100_f_18.JPG,38,234,P10,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_24_d_100_f_18.JPG,38,235,P09,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_25_d_100_f_24.JPG,50,236,P01,caixa estimada pela pose; rosto ~12 px: provavel nao anotavel
+face,shot_25_d_100_f_24.JPG,50,241,P03,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_25_d_100_f_24.JPG,50,242,P04,caixa estimada pela pose; rosto ~12 px: provavel nao anotavel
+face,shot_25_d_100_f_24.JPG,50,243,P02,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_25_d_100_f_24.JPG,50,244,P07,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_25_d_100_f_24.JPG,50,245,P08,caixa estimada pela pose; rosto ~12 px: provavel nao anotavel
+face,shot_25_d_100_f_24.JPG,50,246,P06,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_25_d_100_f_24.JPG,50,247,P10,caixa estimada pela pose; rosto ~12 px: provavel nao anotavel
+face,shot_25_d_100_f_24.JPG,50,248,P09,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_26_d_100_f_35.JPG,73,249,P01,caixa estimada pela pose; rosto ~17 px: provavel nao anotavel
+face,shot_26_d_100_f_35.JPG,73,250,P03,caixa estimada pela pose; rosto ~17 px: provavel nao anotavel
+face,shot_26_d_100_f_35.JPG,73,251,P04,caixa estimada pela pose; rosto ~17 px: provavel nao anotavel
+face,shot_26_d_100_f_35.JPG,73,252,P02,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_26_d_100_f_35.JPG,73,253,P05,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_26_d_100_f_35.JPG,73,254,P07,caixa estimada pela pose; rosto ~17 px: provavel nao anotavel
+face,shot_26_d_100_f_35.JPG,73,255,P08,caixa estimada pela pose; rosto ~17 px: provavel nao anotavel
+face,shot_26_d_100_f_35.JPG,73,256,P06,caixa estimada pela pose; rosto ~17 px: provavel nao anotavel
+face,shot_26_d_100_f_35.JPG,73,257,P10,caixa estimada pela pose; rosto ~17 px: provavel nao anotavel
+face,shot_26_d_100_f_35.JPG,73,258,P09,caixa estimada pela pose; rosto ~17 px: provavel nao anotavel
+face,shot_27_d_100_f_50.JPG,104,263,P01,caixa estimada pela pose
+face,shot_27_d_100_f_50.JPG,104,268,P03,caixa estimada pela pose
+face,shot_27_d_100_f_50.JPG,104,270,P02,caixa estimada pela pose
+face,shot_27_d_100_f_50.JPG,104,271,P05,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_27_d_100_f_50.JPG,104,272,P07,caixa estimada pela pose
+face,shot_27_d_100_f_50.JPG,104,273,P08,caixa estimada pela pose
+face,shot_27_d_100_f_50.JPG,104,274,P06,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_27_d_100_f_50.JPG,104,275,P10,caixa estimada pela pose
+face,shot_27_d_100_f_50.JPG,104,276,P09,caixa estimada pela pose
+face,shot_28_d_100_f_70.JPG,146,277,P01,caixa estimada pela pose
+face,shot_28_d_100_f_70.JPG,146,282,P03,caixa estimada pela pose
+face,shot_28_d_100_f_70.JPG,146,283,P04,caixa estimada pela pose
+face,shot_28_d_100_f_70.JPG,146,284,P02,caixa estimada pela pose
+face,shot_28_d_100_f_70.JPG,146,285,P05,caixa estimada pela pose
+face,shot_28_d_100_f_70.JPG,146,286,P07,caixa estimada pela pose
+face,shot_28_d_100_f_70.JPG,146,287,P08,caixa estimada pela pose
+face,shot_28_d_100_f_70.JPG,146,288,P06,caixa estimada pela pose
+face,shot_28_d_100_f_70.JPG,146,289,P10,caixa estimada pela pose
+face,shot_28_d_100_f_70.JPG,146,290,P09,caixa estimada pela pose
+face,shot_29_d_100_f_140.JPG,292,291,P01,caixa estimada pela pose
+face,shot_29_d_100_f_140.JPG,292,296,P03,caixa estimada pela pose
+face,shot_29_d_100_f_140.JPG,292,298,P02,caixa estimada pela pose
+face,shot_29_d_100_f_140.JPG,292,299,P05,caixa estimada pela pose
+face,shot_29_d_100_f_140.JPG,292,300,P07,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_29_d_100_f_140.JPG,292,301,P08,caixa estimada pela pose
+face,shot_29_d_100_f_140.JPG,292,302,P06,caixa estimada pela pose
+face,shot_29_d_100_f_140.JPG,292,304,P09,caixa estimada pela pose
+face,shot_30_d_120_f_18.JPG,31,319,P01,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_30_d_120_f_18.JPG,31,320,P02,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_30_d_120_f_18.JPG,31,321,P04,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_30_d_120_f_18.JPG,31,322,P05,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_30_d_120_f_18.JPG,31,323,P03,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_30_d_120_f_18.JPG,31,324,P07,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_30_d_120_f_18.JPG,31,325,P08,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_30_d_120_f_18.JPG,31,326,P06,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_30_d_120_f_18.JPG,31,327,P10,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_30_d_120_f_18.JPG,31,328,P09,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_31_d_120_f_24.JPG,42,333,P01,caixa estimada pela pose; rosto ~10 px: provavel nao anotavel
+face,shot_31_d_120_f_24.JPG,42,338,P02,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_31_d_120_f_24.JPG,42,339,P04,caixa estimada pela pose; rosto ~10 px: provavel nao anotavel
+face,shot_31_d_120_f_24.JPG,42,340,P05,caixa estimada pela pose; rosto ~10 px: provavel nao anotavel
+face,shot_31_d_120_f_24.JPG,42,341,P03,caixa estimada pela pose; rosto ~10 px: provavel nao anotavel
+face,shot_31_d_120_f_24.JPG,42,342,P07,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_31_d_120_f_24.JPG,42,343,P08,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_31_d_120_f_24.JPG,42,344,P06,caixa estimada pela pose; rosto ~10 px: provavel nao anotavel
+face,shot_31_d_120_f_24.JPG,42,345,P10,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_31_d_120_f_24.JPG,42,346,P09,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_32_d_120_f_35.JPG,61,347,P01,caixa estimada pela pose; rosto ~14 px: provavel nao anotavel
+face,shot_32_d_120_f_35.JPG,61,352,P02,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_32_d_120_f_35.JPG,61,353,P04,caixa estimada pela pose; rosto ~14 px: provavel nao anotavel
+face,shot_32_d_120_f_35.JPG,61,354,P05,caixa estimada pela pose; rosto ~14 px: provavel nao anotavel
+face,shot_32_d_120_f_35.JPG,61,355,P03,caixa estimada pela pose; rosto ~14 px: provavel nao anotavel
+face,shot_32_d_120_f_35.JPG,61,356,P07,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_32_d_120_f_35.JPG,61,357,P08,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_32_d_120_f_35.JPG,61,358,P06,caixa estimada pela pose; rosto ~14 px: provavel nao anotavel
+face,shot_32_d_120_f_35.JPG,61,359,P10,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_32_d_120_f_35.JPG,61,360,P09,caixa estimada pela pose; rosto ~14 px: provavel nao anotavel
+face,shot_33_d_120_f_50.JPG,87,361,P01,caixa estimada pela pose
+face,shot_33_d_120_f_50.JPG,87,366,P02,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_33_d_120_f_50.JPG,87,367,P04,caixa estimada pela pose
+face,shot_33_d_120_f_50.JPG,87,368,P05,caixa estimada pela pose
+face,shot_33_d_120_f_50.JPG,87,369,P03,caixa estimada pela pose
+face,shot_33_d_120_f_50.JPG,87,370,P07,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_33_d_120_f_50.JPG,87,371,P08,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_33_d_120_f_50.JPG,87,372,P06,caixa estimada pela pose
+face,shot_33_d_120_f_50.JPG,87,373,P10,caixa estimada pela pose
+face,shot_33_d_120_f_50.JPG,87,374,P09,caixa estimada pela pose
+face,shot_34_d_120_f_70.JPG,122,375,P01,caixa estimada pela pose
+face,shot_34_d_120_f_70.JPG,122,380,P02,caixa estimada pela pose
+face,shot_34_d_120_f_70.JPG,122,381,P04,caixa estimada pela pose
+face,shot_34_d_120_f_70.JPG,122,382,P05,caixa estimada pela pose
+face,shot_34_d_120_f_70.JPG,122,383,P03,caixa estimada pela pose
+face,shot_34_d_120_f_70.JPG,122,384,P07,"rosto nao proposto (de costas, coberto ou ilegivel)"
+face,shot_34_d_120_f_70.JPG,122,385,P08,caixa estimada pela pose
+face,shot_34_d_120_f_70.JPG,122,386,P06,caixa estimada pela pose
+face,shot_34_d_120_f_70.JPG,122,387,P10,caixa estimada pela pose
+face,shot_34_d_120_f_70.JPG,122,388,P09,caixa estimada pela pose
+face,shot_35_d_120_f_140.JPG,244,389,P01,caixa estimada pela pose
+face,shot_35_d_120_f_140.JPG,244,394,P02,caixa estimada pela pose
+face,shot_35_d_120_f_140.JPG,244,395,P04,caixa estimada pela pose
+face,shot_35_d_120_f_140.JPG,244,396,P05,caixa estimada pela pose
+face,shot_35_d_120_f_140.JPG,244,397,P03,caixa estimada pela pose
+face,shot_35_d_120_f_140.JPG,244,398,P07,caixa estimada pela pose
+face,shot_35_d_120_f_140.JPG,244,399,P08,caixa estimada pela pose
+face,shot_35_d_120_f_140.JPG,244,400,P06,caixa estimada pela pose
+face,shot_35_d_120_f_140.JPG,244,401,P10,caixa estimada pela pose
+face,shot_35_d_120_f_140.JPG,244,402,P09,caixa estimada pela pose
+ocr,shot_7_d_40_f_18.JPG,94,,,letra ~9 px: decidir se e legivel
+ocr,shot_13_d_60_f_18.JPG,63,,,letra ~6 px: decidir se e legivel
+ocr,shot_14_d_60_f_24.JPG,84,,,letra ~8 px: decidir se e legivel
+ocr,shot_18_d_80_f_18.JPG,47,,,letra ~5 px: decidir se e legivel
+ocr,shot_19_d_80_f_24.JPG,63,,,letra ~6 px: decidir se e legivel
+ocr,shot_20_d_80_f_35.JPG,91,,,letra ~9 px: decidir se e legivel
+ocr,shot_24_d_100_f_18.JPG,38,,,letra ~4 px: decidir se e legivel
+ocr,shot_25_d_100_f_24.JPG,50,,,letra ~5 px: decidir se e legivel
+ocr,shot_26_d_100_f_35.JPG,73,,,letra ~7 px: decidir se e legivel
+ocr,shot_27_d_100_f_50.JPG,104,,,letra ~9 px: decidir se e legivel
+ocr,shot_30_d_120_f_18.JPG,31,,,letra ~3 px: decidir se e legivel
+ocr,shot_31_d_120_f_24.JPG,42,,,letra ~4 px: decidir se e legivel
+ocr,shot_32_d_120_f_35.JPG,61,,,letra ~6 px: decidir se e legivel
+ocr,shot_33_d_120_f_50.JPG,87,,,letra ~9 px: decidir se e legivel
+roupas,shot_4_d_20_f_50.JPG,522,424,P05,faltou propor calca
+roupas,shot_5_d_20_f_70.JPG,731,435,P05,faltou propor calca
+roupas,shot_6_d_20_f_140.JPG,1462,443,P06,faltou propor parte de cima e calca
+roupas,shot_7_d_40_f_18.JPG,94,453,P03,sem pose: roupa nao proposta
+roupas,shot_12_d_40_f_140.JPG,731,35,P10,faltou propor parte de cima e calca
+roupas,shot_12_d_40_f_140.JPG,731,37,P02,faltou propor parte de cima
+roupas,shot_13_d_60_f_18.JPG,63,46,P07,sem pose: roupa nao proposta
+roupas,shot_18_d_80_f_18.JPG,47,126,P03,sem pose: roupa nao proposta
+roupas,shot_19_d_80_f_24.JPG,63,139,P03,sem pose: roupa nao proposta
+roupas,shot_19_d_80_f_24.JPG,63,143,P07,sem pose: roupa nao proposta
+roupas,shot_24_d_100_f_18.JPG,38,222,P01,sem pose: roupa nao proposta
+roupas,shot_24_d_100_f_18.JPG,38,227,P03,sem pose: roupa nao proposta
+roupas,shot_24_d_100_f_18.JPG,38,230,P05,faltou propor parte de cima e calca
+roupas,shot_24_d_100_f_18.JPG,38,231,P07,sem pose: roupa nao proposta
+roupas,shot_24_d_100_f_18.JPG,38,235,P09,sem pose: roupa nao proposta
+roupas,shot_25_d_100_f_24.JPG,50,241,P03,sem pose: roupa nao proposta
+roupas,shot_25_d_100_f_24.JPG,50,244,P07,sem pose: roupa nao proposta
+roupas,shot_29_d_100_f_140.JPG,292,299,P05,faltou propor calca
+roupas,shot_30_d_120_f_18.JPG,31,320,P02,sem pose: roupa nao proposta
+roupas,shot_30_d_120_f_18.JPG,31,321,P04,sem pose: roupa nao proposta
+roupas,shot_30_d_120_f_18.JPG,31,322,P05,sem pose: roupa nao proposta
+roupas,shot_30_d_120_f_18.JPG,31,323,P03,sem pose: roupa nao proposta
+roupas,shot_30_d_120_f_18.JPG,31,324,P07,sem pose: roupa nao proposta
+roupas,shot_30_d_120_f_18.JPG,31,327,P10,sem pose: roupa nao proposta
+roupas,shot_30_d_120_f_18.JPG,31,328,P09,sem pose: roupa nao proposta
+roupas,shot_31_d_120_f_24.JPG,42,338,P02,sem pose: roupa nao proposta
+roupas,shot_31_d_120_f_24.JPG,42,342,P07,sem pose: roupa nao proposta
+roupas,shot_31_d_120_f_24.JPG,42,345,P10,sem pose: roupa nao proposta
+roupas,shot_31_d_120_f_24.JPG,42,346,P09,sem pose: roupa nao proposta
+roupas,shot_32_d_120_f_35.JPG,61,352,P02,sem pose: roupa nao proposta
+roupas,shot_33_d_120_f_50.JPG,87,366,P02,sem pose: roupa nao proposta
+bbox,shot_18_d_80_f_18.JPG,47,,P07,pessoa sem caixa na deteccao atual (aparece nas outras fotos de 80 m)
+bbox,shot_25_d_100_f_24.JPG,50,,P05,pessoa sem caixa na deteccao atual (aparece nas outras fotos de 100 m)
