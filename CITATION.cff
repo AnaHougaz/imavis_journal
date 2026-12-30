@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or the annotations, please cite the paper."
+type: software
+title: "Evaluating the Applicability of IEC 62676-4 Pixel Density Levels to Deep Neural Networks: code and annotations"
+authors:
+  - {family-names: Hougaz, given-names: Ana, affiliation: SENAI CIMATEC}
+  - {family-names: Oliveira, given-names: Laurinne, affiliation: SENAI CIMATEC}
+  - {family-names: Reis, given-names: Gabriel, affiliation: SENAI CIMATEC}
+  - {family-names: Reis, given-names: Giselly, affiliation: SENAI CIMATEC}
+  - {family-names: Amparo, given-names: Lucas, affiliation: SENAI CIMATEC}
+version: 1.0.0
+date-released: "2026-12-30"
+repository-code: "https://github.com/AnaHougaz/imavis_journal"
+keywords: [IEC 62676-4, pixels per meter, deep learning, photogrammetry, video surveillance]

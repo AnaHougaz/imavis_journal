@@ -1,25 +1,15 @@
-# Métricas — Detecção e Segmentação
+# Results
 
-Três configurações de inferência foram rodadas para o estudo:
+CSV files behind the tables and figures of the paper. `python -m scripts.verify_results` compares the main values with the text.
 
-| Config | Modelo | min_size | max_size | det_per_img | Arquivo de resumo |
-|---|---|---|---|---|---|
-| Baseline | Faster R-CNN | 800 | 1333 | 100 | `coco_summary_bbox_ms800.csv` |
-| Reduzido | Faster R-CNN | 320 | 500 | 20 | `coco_summary_bbox_ms320.csv` |
-| Reduzido | Mask R-CNN | 320 | 500 | 20 | `coco_summary_segm.csv` |
+| Files | Task | Content |
+|:--|:--|:--|
+| `scene_*.csv`, `per_image_scene_metrics.csv` | Scene | Top-k per PPM range; FOV and resampling controls |
+| `det_seg_*.csv`, `per_image_det_seg_metrics.csv` | Detection and segmentation | AP, recall, and precision for inputs of 483, 1207, and 2560 px (`size` 500, 1333, 2560); PPM for 50% and 90% recall |
+| `pose_*.csv`, `per_image_pose_metrics.csv` | Pose | OKS-AP, recall, and PCK |
+| `par_*.csv`, `per_person_par.csv` | Fine-grained | mA, recall, and specificity per PPM range, attribute, and configuration |
+| `face_*.csv`, `per_face_metrics.csv` | Face | detection, rank-1, CMC, and verification |
+| `ocr_*.csv`, `per_word_ocr_metrics.csv` | Text | detection, reading, and complete pipeline |
+| `runtime.csv` | All | inference time and GPU memory |
 
-- **Baseline (ms800):** AP@0.5 = 0.622 (referência original, executado em CPU)
-- **Reduzido (ms320):** bbox AP@0.5 = 0.304, mask AP@0.5 = 0.279
-- A diferença de ~51% no bbox entre ms800 e ms320 mostra que a **resolução interna** é o fator dominante; a diferença bbox × mask no mesmo setting (ms320) é de apenas 0.025, mostrando que a segmentação herda o erro de localização, não adiciona erro próprio.
-
-## Per-image
-
-- `per_image_metrics_bbox_ms800.csv` — detecção, ms800
-- `per_image_metrics_bbox_ms320.csv` — detecção, ms320
-- `per_image_segmentation_metrics.csv` — segmentação, ms320
-
-## Predições
-
-- `outputs/predictions/predictions_bbox_ms800.json` — bbox baseline
-- `outputs/predictions/predictions_bbox_ms320.json` — bbox reduzido
-- `outputs/predictions/predictions_segmentation.json` — mask
+`coco_summary*`, `per_image_metrics_bbox_*`, and `per_image_segmentation_metrics.csv` belong to an earlier evaluation of detection and segmentation. They are kept for the record and are **not** used in the paper.

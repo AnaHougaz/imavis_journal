@@ -1,68 +1,26 @@
-# data/ — Anotações e imagens
+# Data
 
-## Estrutura
-```text
-data/
-├── images/ # 36 imagens (shot_<n>d<dist>f<focal>.JPG)
-├── labels_yolo/ # 36 .txt em formato YOLO (origem da detecção)
-└── labels_coco/
-├── annotations_detection_coco.json # ground truth da DETECÇÃO (fonte: yolo_to_coco.py)
-├── annotations_detection.csv # visão achatada do anterior
-├── annotations_segmentation_coco.json # ground truth da SEGMENTAÇÃO (fonte: merge)
-├── annotations_segmentation.csv # visão achatada do anterior
-└── _annotations_formatado.json # export bruto do Roboflow (fonte da segmentação)
-```
+## Photographs
 
-## Formatos
+The 36 photographs show identifiable people and are not distributed in this repository. They are available upon request to the corresponding author of the paper. After receiving them, copy the files to `data/images/`.
 
-**YOLO** (`.txt`): `<classe> <x_center> <y_center> <w> <h>`, normalizado em [0,1]. Só bbox, sem máscara. Não foi usado pra detecção. Usamos yolo_to_coco e usamos as anotações padrão COCO.
+File names follow the pattern `shot_<n>_d_<distance in m>_f_<focal length in mm>.JPG`. PPM is calculated from the focal length recorded in the EXIF metadata (Nikon D7000, 4928 × 3264 pixels, pixel pitch of 4.79 µm), so the metadata must be preserved.
 
-**COCO** (`.json`): estrutura `{images, annotations, categories}`. Bbox em pixels `[x,y,w,h]`; na segmentação, `segmentation` com lista de polígonos em pixels. Formato exigido pelo `pycocotools`/`COCOeval`.
+## Reference annotations (`labels_coco/`)
 
-## Pipelines
+| File | Content |
+|:--|:--|
+| `annotations_detection_coco.json` | boxes of 488 objects: 348 people, 107 cars, 33 motorcycles |
+| `annotations_segmentation_coco.json` | instance masks of the same classes |
+| `annotations_pose_coco.json` | 17 COCO keypoints for 344 people |
+| `annotations_face_coco.json` | 346 face boxes; `category_id` is the anonymous identity (1–10) |
+| `annotations_ocr_coco.json` | poster and 108 word boxes with transcription |
 
-### Detecção — `annotations_detection_coco.json`
+Boxes are `[x, y, width, height]` in pixels of the original photograph. Categories follow COCO: person 1, car 3, motorcycle 4. Files that begin with `_` are the original Roboflow exports used by the scripts in `src/data/`.
 
-Gerado por `src/data/yolo_to_coco.py`. Mapeamento de classes para os IDs COCO pré-treinados: `person→1`, `car→3`, `motorcycle→4`. Usado pelo `evaluate.py` com `iouType="bbox"`.
+## Person attributes (`preannotations/atributos_pessoa/`)
 
-### Segmentação — `annotations_segmentation_coco.json`
+- `atributos_por_pessoa.csv`: one row per participant (P01–P10); 1 = present, 0 = absent.
+- `por_foto.csv`: attributes that change between photographs (the hat of P03); an empty value means that it could not be determined and is excluded from the evaluation.
 
-Gerado por `src/data/merge_segmentation_annotations.py` a partir de `_annotations_formatado.json` + `annotations_detection_coco.json`. Faz:
-
-1. **Remapeia categorias** do Roboflow (`{1:car, 2:motorcycle, 3:person}`) para COCO (`{3:car, 4:motorcycle, 1:person}`).
-2. **Normaliza filenames**: o Roboflow exporta `shot_X_JPG.rf.<hash>.JPG`; o merge remove o sufixo `_JPG.rf.<hash>` e volta para `shot_X.JPG`.
-3. **Funde fragmentos de oclusão**: quando uma pessoa cobre parte de um carro, o carro foi anotado em 2–3 polígonos separados. O merge une esses polígonos numa única anotação multi-polígono (`segmentation: [poly1, poly2, ...]`), que é o formato oficial do COCO para oclusão.
-
-Sem o merge, o `COCOeval(iouType="segm")` compararia a máscara prevista com cada fragmento isolado e marcaria tudo como miss. Com o merge, a máscara unificada casa com a predição e o mAP de máscara fica **comparável ao de bbox** (mesmos ~488 objetos físicos).
-
-## CSV
-
-`src/data/export_annotations_csv.py` achata os JSONs em CSV (uma linha por anotação) para inspeção. Fonte de verdade continua sendo o JSON; o CSV é **derivado**. Se editar o CSV, o pipeline não vê. Regenere sempre após mudanças:
-
-```bash
-python -m src.data.export_annotations_csv
-```
-
-## Ordem de execução agora
-
-```bash
-# 1. Renomear JSON de detecção
-git mv data/labels_coco/annotations_coco.json data/labels_coco/annotations_detection_coco.json
-```
-# 2. Atualizar paths nos scripts
-grep -rl "data/labels_coco/annotations_coco.json" src/ | \
-  xargs sed -i 's|data/labels_coco/annotations_coco.json|data/labels_coco/annotations_detection_coco.json|g'
-
-# 3. Substituir merge_segmentation_annotations.py (versão nova, com normalize_fname)
-
-# 4. Rodar o merge
-python -m src.data.merge_segmentation_annotations
-
-# 5. Exportar CSVs
-python -m src.data.export_annotations_csv
-
-# 6. Colar data/README.md
-
-# 7. Sanity check: detecção continua funcionando?
-python -u -m src.evaluation.evaluate ; echo "exit: $?"
-```
+The other folders in `preannotations/` contain initial suggestions used during the annotation and are not reference data, except `pessoas.csv`, which associates each person box with an anonymous code.
