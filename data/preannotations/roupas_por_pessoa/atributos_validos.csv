@@ -1,0 +1,295 @@
+grupo,atributo
+animal,cheetah
+animal,giraffe
+animal,leopard
+animal,peacock
+animal,snakeskin (pattern)
+animal,zebra
+leather,crocodile
+leather,shearling
+leather,snakeskin
+leather,suede
+length,above-the-hip (length)
+length,above-the-knee (length)
+length,below the knee (length)
+length,elbow-length
+length,floor (length)
+length,hip (length)
+length,knee (length)
+length,maxi (length)
+length,micro (length)
+length,midi
+length,mini (length)
+length,short (length)
+length,sleeveless
+length,three quarter (length)
+length,wrist-length
+neckline type,asymmetric (neckline)
+neckline type,boat (neck)
+neckline type,choker (neck)
+neckline type,collarless
+neckline type,cowl (neck)
+neckline type,crew (neck)
+neckline type,crossover (neck)
+neckline type,halter (neck)
+neckline type,high (neck)
+neckline type,illusion (neck)
+neckline type,keyhole (neck)
+neckline type,off-the-shoulder
+neckline type,one shoulder
+neckline type,oval (neck)
+neckline type,plunging (neckline)
+neckline type,queen anne (neck)
+neckline type,round (neck)
+neckline type,scoop (neck)
+neckline type,square (neckline)
+neckline type,straight across (neck)
+neckline type,surplice (neck)
+neckline type,sweetheart (neckline)
+neckline type,turtle (neck)
+neckline type,u-neck
+neckline type,v-neck
+nickname,accordion (skirt)
+nickname,anorak
+nickname,asymmetric (collar)
+nickname,ball gown (skirt)
+nickname,banded (collar)
+nickname,bell (sleeve)
+nickname,bermuda (shorts)
+nickname,biker (jacket)
+nickname,bishop (sleeve)
+nickname,blanket (coat)
+nickname,blazer
+nickname,bloomers
+nickname,blouson (dress)
+nickname,boardshorts
+nickname,bodycon (dress)
+nickname,bolero
+nickname,bomber (jacket)
+nickname,booty (shorts)
+nickname,bow (collar)
+nickname,camisole
+nickname,camo (pants)
+nickname,cap (sleeve)
+nickname,capri (pants)
+nickname,cargo (pants)
+nickname,cargo (pocket)
+nickname,cargo (shorts)
+nickname,cargo (skirt)
+nickname,chanel (jacket)
+nickname,chelsea (collar)
+nickname,chemise (dress)
+nickname,cheongsams
+nickname,circular flounce (sleeve)
+nickname,classic (t-shirt)
+nickname,classic military (jacket)
+nickname,crop (jacket)
+nickname,crop (pants)
+nickname,crop (top)
+nickname,culotte (shorts)
+nickname,culottes
+nickname,curved (pocket)
+nickname,dirndl (skirt)
+nickname,"dolman (sleeve), batwing (sleeve)"
+nickname,dress (coat )
+nickname,dropped-shoulder sleeve
+nickname,duffle (coat)
+nickname,duster (coat)
+nickname,flamenco (skirt)
+nickname,flap (pocket)
+nickname,godet (skirt)
+nickname,gown
+nickname,gypsy (skirt)
+nickname,halter (dress)
+nickname,halter (top)
+nickname,harem (pants)
+nickname,henley (shirt)
+nickname,hip-huggers (pants)
+nickname,hobble (skirt)
+nickname,hoodie
+nickname,jabot (collar)
+nickname,jeans
+nickname,jodhpur
+nickname,jumper (dress)
+nickname,kaftan
+nickname,kangaroo (pocket)
+nickname,kilt
+nickname,kimono
+nickname,kimono (sleeve)
+nickname,leg of mutton (sleeve)
+nickname,leggings
+nickname,lounge (shorts)
+nickname,mandarin (collar)
+nickname,mao (jacket)
+nickname,military (coat)
+nickname,napoleon (lapel)
+nickname,nehru (jacket)
+nickname,nightgown
+nickname,norfolk (jacket)
+nickname,notched (lapel)
+nickname,oversized (collar)
+nickname,oversized (lapel)
+nickname,parka
+nickname,patch (pocket)
+nickname,pea (coat)
+nickname,pea (jacket)
+nickname,peak (lapel)
+nickname,peasant (top)
+nickname,peg (pants)
+nickname,peter pan (collar)
+nickname,poet (sleeve)
+nickname,polo (collar)
+nickname,polo (shirt)
+nickname,prairie (skirt)
+nickname,puff (sleeve)
+nickname,puffer (coat)
+nickname,puffer (jacket)
+nickname,raglan (sleeve)
+nickname,raglan (t-shirt)
+nickname,rah-rah (skirt)
+nickname,raincoat
+nickname,regular (collar)
+nickname,ringer (t-shirt)
+nickname,robe
+nickname,roll-up (shorts)
+nickname,rugby (shirt)
+nickname,safari (jacket)
+nickname,sailor (collar)
+nickname,sailor (pants)
+nickname,sailor (shirt)
+nickname,sarong (skirt)
+nickname,seam (pocket)
+nickname,set-in sleeve
+nickname,shawl (lapel)
+nickname,shearling (coat)
+nickname,sheath (dress)
+nickname,sheath (skirt)
+nickname,shift (dress)
+nickname,shirt (collar)
+nickname,shirt (dress)
+nickname,short (shorts)
+nickname,skater (dress)
+nickname,skater (skirt)
+nickname,skort
+nickname,slash (pocket)
+nickname,slip (dress)
+nickname,smock (top)
+nickname,stand-away (collar)
+nickname,sundress
+nickname,sweater (dress)
+nickname,sweatpants
+nickname,swing (coat)
+nickname,tank (top)
+nickname,tea (dress)
+nickname,teddy bear (coat)
+nickname,tie-up (shorts)
+nickname,track (jacket)
+nickname,track (pants)
+nickname,trench (coat)
+nickname,trucker (jacket)
+nickname,trunks
+nickname,tube (top)
+nickname,tulip (skirt)
+nickname,tulip (sleeve)
+nickname,tunic (dress)
+nickname,tunic (top)
+nickname,tutu (skirt)
+nickname,tuxedo (jacket)
+nickname,undershirt
+nickname,varsity (jacket)
+nickname,welt (pocket)
+nickname,windbreaker
+nickname,wrap (coat)
+nickname,wrap (dress)
+nickname,wrap (skirt)
+non-textile material type,bone
+non-textile material type,feather
+non-textile material type,fur
+non-textile material type,gem
+non-textile material type,ivory
+non-textile material type,metal
+non-textile material type,no non-textile material
+non-textile material type,plastic
+non-textile material type,rubber
+non-textile material type,wood
+opening type,buckled (opening)
+opening type,chained (opening)
+opening type,double breasted
+opening type,fly (opening)
+opening type,lace up
+opening type,no opening
+opening type,single breasted
+opening type,toggled (opening)
+opening type,wrapping
+opening type,zip-up
+silhouette,a-line
+silhouette,asymmetrical
+silhouette,baggy
+silhouette,balloon
+silhouette,bell
+silhouette,bell bottom
+silhouette,bootcut
+silhouette,circle
+silhouette,curved (fit)
+silhouette,fit and flare
+silhouette,flare
+silhouette,high low
+silhouette,loose (fit)
+silhouette,mermaid
+silhouette,oversized
+silhouette,peg
+silhouette,pencil
+silhouette,peplum
+silhouette,regular (fit)
+silhouette,straight
+silhouette,symmetrical
+silhouette,tent
+silhouette,tight (fit)
+silhouette,trumpet
+silhouette,wide leg
+"textile finishing, manufacturing techniques",applique(a)
+"textile finishing, manufacturing techniques",bead(a)
+"textile finishing, manufacturing techniques",burnout
+"textile finishing, manufacturing techniques",cutout
+"textile finishing, manufacturing techniques",distressed
+"textile finishing, manufacturing techniques",embossed
+"textile finishing, manufacturing techniques",frayed
+"textile finishing, manufacturing techniques",gathering
+"textile finishing, manufacturing techniques",lining
+"textile finishing, manufacturing techniques",no special manufacturing technique
+"textile finishing, manufacturing techniques",perforated
+"textile finishing, manufacturing techniques",pleat
+"textile finishing, manufacturing techniques",printed
+"textile finishing, manufacturing techniques",quilted
+"textile finishing, manufacturing techniques",rivet(a)
+"textile finishing, manufacturing techniques",ruched
+"textile finishing, manufacturing techniques",sequin(a)
+"textile finishing, manufacturing techniques",slit
+"textile finishing, manufacturing techniques",smocking
+"textile finishing, manufacturing techniques",tiered
+"textile finishing, manufacturing techniques",washed
+textile pattern,abstract
+textile pattern,argyle
+textile pattern,camouflage
+textile pattern,cartoon
+textile pattern,check
+textile pattern,chevron
+textile pattern,dot
+textile pattern,fair isle
+textile pattern,floral
+textile pattern,geometric
+textile pattern,herringbone (pattern)
+textile pattern,houndstooth (pattern)
+textile pattern,"letters, numbers"
+textile pattern,paisley
+textile pattern,plain (pattern)
+textile pattern,plant
+textile pattern,stripe
+textile pattern,toile de jouy
+waistline,basque (wasitline)
+waistline,dropped waistline
+waistline,empire waistline
+waistline,high waist
+waistline,low waist
+waistline,no waistline
+waistline,normal waist
